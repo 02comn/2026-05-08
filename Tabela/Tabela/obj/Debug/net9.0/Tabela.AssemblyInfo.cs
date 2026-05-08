@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Tabela")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4a3d61616de1e028f5b0fdf5e8eca2d9fc19091e")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f0f32a67c0a3e840cb9d26f9ee31e4501d3b9b24")]
 [assembly: System.Reflection.AssemblyProductAttribute("Tabela")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Tabela")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -3,8 +3,16 @@
   "WorkspaceRootPath": "E:\\Pedro Miguel\\GitHub\\2026-05-08\\Tabela\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{CD0C7609-2D52-4D33-A3EE-E863B855D1E1}|Tabela\\Tabela.csproj|e:\\pedro miguel\\github\\2026-05-08\\tabela\\tabela\\views\\funcionario\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CD0C7609-2D52-4D33-A3EE-E863B855D1E1}|Tabela\\Tabela.csproj|solutionrelative:tabela\\views\\funcionario\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{CD0C7609-2D52-4D33-A3EE-E863B855D1E1}|Tabela\\Tabela.csproj|e:\\pedro miguel\\github\\2026-05-08\\tabela\\tabela\\views\\agencia\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{CD0C7609-2D52-4D33-A3EE-E863B855D1E1}|Tabela\\Tabela.csproj|solutionrelative:tabela\\views\\agencia\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD0C7609-2D52-4D33-A3EE-E863B855D1E1}|Tabela\\Tabela.csproj|e:\\pedro miguel\\github\\2026-05-08\\tabela\\tabela\\controllers\\funcionariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD0C7609-2D52-4D33-A3EE-E863B855D1E1}|Tabela\\Tabela.csproj|solutionrelative:tabela\\controllers\\funcionariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{CD0C7609-2D52-4D33-A3EE-E863B855D1E1}|Tabela\\Tabela.csproj|e:\\pedro miguel\\github\\2026-05-08\\tabela\\tabela\\controllers\\agenciacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -22,11 +30,37 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\Pedro Miguel\\GitHub\\2026-05-08\\Tabela\\Tabela\\Views\\Funcionario\\Index.cshtml",
+              "RelativeDocumentMoniker": "Tabela\\Views\\Funcionario\\Index.cshtml",
+              "ToolTip": "E:\\Pedro Miguel\\GitHub\\2026-05-08\\Tabela\\Tabela\\Views\\Funcionario\\Index.cshtml",
+              "RelativeToolTip": "Tabela\\Views\\Funcionario\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-08T12:53:16.41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 2,
+              "Title": "FuncionarioController.cs",
+              "DocumentMoniker": "E:\\Pedro Miguel\\GitHub\\2026-05-08\\Tabela\\Tabela\\Controllers\\FuncionarioController.cs",
+              "RelativeDocumentMoniker": "Tabela\\Controllers\\FuncionarioController.cs",
+              "ToolTip": "E:\\Pedro Miguel\\GitHub\\2026-05-08\\Tabela\\Tabela\\Controllers\\FuncionarioController.cs",
+              "RelativeToolTip": "Tabela\\Controllers\\FuncionarioController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T12:52:47.514Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "_Layout.cshtml",
               "DocumentMoniker": "E:\\Pedro Miguel\\GitHub\\2026-05-08\\Tabela\\Tabela\\Views\\Shared\\_Layout.cshtml",
               "RelativeDocumentMoniker": "Tabela\\Views\\Shared\\_Layout.cshtml",
@@ -34,25 +68,24 @@
               "RelativeToolTip": "Tabela\\Views\\Shared\\_Layout.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAABwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-05-08T11:55:50.105Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-08T11:55:50.105Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Index.cshtml",
               "DocumentMoniker": "E:\\Pedro Miguel\\GitHub\\2026-05-08\\Tabela\\Tabela\\Views\\Agencia\\Index.cshtml",
               "RelativeDocumentMoniker": "Tabela\\Views\\Agencia\\Index.cshtml",
-              "ToolTip": "E:\\Pedro Miguel\\GitHub\\2026-05-08\\Tabela\\Tabela\\Views\\Agencia\\Index.cshtml*",
-              "RelativeToolTip": "Tabela\\Views\\Agencia\\Index.cshtml*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAZAAAAAAAAAA==",
+              "ToolTip": "E:\\Pedro Miguel\\GitHub\\2026-05-08\\Tabela\\Tabela\\Views\\Agencia\\Index.cshtml",
+              "RelativeToolTip": "Tabela\\Views\\Agencia\\Index.cshtml",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-05-08T11:55:31.429Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "AgenciaController.cs",
               "DocumentMoniker": "E:\\Pedro Miguel\\GitHub\\2026-05-08\\Tabela\\Tabela\\Controllers\\AgenciaController.cs",
               "RelativeDocumentMoniker": "Tabela\\Controllers\\AgenciaController.cs",
@@ -60,8 +93,7 @@
               "RelativeToolTip": "Tabela\\Controllers\\AgenciaController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-08T11:54:56.556Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-08T11:54:56.556Z"
             }
           ]
         }
